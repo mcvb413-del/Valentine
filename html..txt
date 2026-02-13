@@ -1,0 +1,61 @@
+index.html
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For You ❤️</title>
+
+<style>
+body{
+  text-align:center;
+  font-family:Arial;
+  background:white;
+  padding-top:40px;
+  overflow:hidden;
+}
+img{
+  width:260px;
+  border-radius:12px;
+}
+button{
+  padding:12px 22px;
+  font-size:18px;
+  margin:10px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  position:relative;
+}
+.yes{background:#ff4d6d;color:white;}
+.no{background:#ddd;position:absolute;}
+</style>
+
+<script>
+function yes(){
+  document.body.innerHTML =
+  "<h1>Yaaay ❤️</h1><p>You just made me the happiest person alive 😍</p>";
+}
+
+function moveButton(){
+  var btn = document.getElementById("noBtn");
+  var x = Math.random() * (window.innerWidth - 100);
+  var y = Math.random() * (window.innerHeight - 50);
+  btn.style.left = x + "px";
+  btn.style.top = y + "px";
+}
+</script>
+
+</head>
+
+<body>
+
+<img src="https://media.giphy.com/media/3o7abKhOpu0NwenH3O/giphy.gif"><br><br>
+
+<h2>Will you be my Valentine? ❤️</h2>
+
+<button class="yes" onclick="yes()">Yes</button>
+<button id="noBtn" class="no" onmouseover="moveButton()">No</button>
+
+</body>
+</html>
